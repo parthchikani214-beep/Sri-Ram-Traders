@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #101010;
+  --color-walnut: #38251B;
+  --color-gold: #C9A45C;
+  --color-gold-light: #DFC07F;
+  --color-beige: #E9E1D5;
+  --color-beige-soft: #F4EFE7;
+  --color-charcoal: #1E1A17;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #101010;
+    color: #f7f3ec;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Custom subtle architectural scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #101010;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #38251B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C9A45C;
+}
+
+/* Wood grain texture overlay utility */
+.wood-grain-subtle {
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(201, 164, 92, 0.02) 0px,
+      rgba(201, 164, 92, 0.02) 2px,
+      transparent 2px,
+      transparent 14px
+    ),
+    radial-gradient(circle at 20% 20%, rgba(201, 164, 92, 0.05), transparent 55%);
+}
